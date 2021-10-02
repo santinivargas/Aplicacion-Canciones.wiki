@@ -6,7 +6,6 @@
 | RQ03 | El módulo requiere una ventana actualizar que al momento de seleccionar la canción y opción a modificar (Nombre, duración, ID en la lista). | Sergio Argalle | Santiago Vargas |
 | RQ04 | Habrá una ventana de informe, debe tener el nombre de las tres canciones más largas, ordenadas por el tiempo de duración de la canción ingresado previamente ingresado por el usuario administrador.| Sergio Argalle | Santiago Vargas |
 | RQ05 | No se permitirá ingresar canciones sin los datos solicitados al usuario administrador completos (Nombre, duración, ID en la lista, nombre de álbum), no se podrán procesar pedidos de canciones hasta que cuenten con esa información, debe presentarse una ventana emergente que indique al usuario error en datos o ausencia de datos ingresados.| Sergio Argalle | Santiago Vargas |
-| RQ06 | La aplicación deberá ser desarrollada en lenguaje Java.| Sergio Argalle | Santiago Vargas |
 #### REQUERIMIENTOS NO FUNCIONALES
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|
@@ -14,3 +13,4 @@
 | RQ02 | La aplicación debe ser compatible con todas las versiones de Windows, desde Windows 95.| Sergio Argalle | Santiago Vargas |
 | RQ03 | Se debe utilizar MySQL para construir una base de datos que almacene la información de las canciones disponibles.| Sergio Argalle | Santiago Vargas |
 | RQ04 | El registro no tendrá asociado un límite de canciones.| Sergio Argalle | Santiago Vargas |
+| RQ05 | La aplicación deberá ser desarrollada en lenguaje Java.| Sergio Argalle | Santiago Vargas |
