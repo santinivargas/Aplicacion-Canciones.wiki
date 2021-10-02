@@ -1,7 +1,7 @@
 # Proyecto Canciones
 * [Inicio][Inicio]
-* [Requisitos][Requisitos]
-* [Requerimientos][Requerimientos]
+* [Requisitos][requisitos]
+* [Requerimientos][requerimientos]
 
 [home]: https://github.com/myproject/wiki/Home
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
