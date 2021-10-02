@@ -1,4 +1,4 @@
-# My menu
+# Proyecto Canciones
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
