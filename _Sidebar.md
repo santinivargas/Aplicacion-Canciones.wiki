@@ -1,8 +1,8 @@
 # Proyecto Canciones
 * [Requisitos][requisitos]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Requerimientos][requerimientos]
+* [Casos de Uso][casosdeuso]
 
 [requisitos]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[requerimientos]: https://github.com/myproject/wiki/Technical-documentation
+[casosdeuso]: https://github.com/myproject/wiki/User-manual
