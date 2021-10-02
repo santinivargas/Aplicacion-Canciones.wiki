@@ -7,3 +7,4 @@ cálculos sobre los datos.
 
 * [Requisitos](Requisitos)
 * [Requerimientos](Requerimientos)
+* [Casos de Uso](casosdeuso)
