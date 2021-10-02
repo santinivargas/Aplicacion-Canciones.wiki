@@ -1,7 +1,7 @@
 #### REQUERIMIENTOS FUNCIONALES
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 | El sistema manejará un registro de canciones. Donde el usuario administrador puede crear, visualizar, editar y eliminar las canciones con el nombre de la canción.| Sergio Argalle | Santiago Vargas |
+| RQ01 | El sistema manejará un registro de canciones. Donde el usuario administrador puede agregar, eliminar, actualizar, visualizar canciones con el nombre de la canción.| Sergio Argalle | Santiago Vargas |
 | RQ02 | El usuario administrador podrá gestionar los datos de cada canción con el nombre de la misma, el nombre del álbum y el tiempo de duración pormedio de una opción llamada actualizar, El perfil de administrador contará con la opción de poder ingresar a los módulos de canción, y álbumes. | Sergio Argalle | Santiago Vargas |
 | RQ03 | El módulo permitirá añadir, modificar, listar o eliminar la información de una canción, además se requiere una ventana actualizar que al momentode seleccionar la canción y opción a modificar (Nombre, duración, ID en la lista, nombre de álbum). | Sergio Argalle | Santiago Vargas |
 | RQ04 | Habrá una ventana de informe, debe tener el nombre de las tres canciones más largas, ordenadas por el tiempo de duración de la canción ingresado previamente ingresado por el usuario administrador.| Sergio Argalle | Santiago Vargas |
