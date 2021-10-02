@@ -4,3 +4,6 @@ control sobre sus álbumes y el inventario de sus canciones, el administrador de
 construir una aplicación que permita almacenar la información de las canciones y realizar algunos 
 cálculos sobre los datos.
 #### FASE DE ANALISIS
+
+* [Requisitos](Requisitos)
+* [Requerimientos](Requerimientos)
