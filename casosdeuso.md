@@ -3,6 +3,7 @@
 |------|--------|-------------|
 | [CU01](CU01) | Almacenar una canción| Alta |
 | [CU02](CU02) | Actualizar canción| Alta |
+| [CU03](CU03) | Borrar canción| Media |
 #### DIAGRAMA GENERAL DE CASOS DE USO
 
 [Volver][volver]
