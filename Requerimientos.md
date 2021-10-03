@@ -12,3 +12,7 @@
 | RQ02 | Se debe utilizar MySQL para construir una base de datos que almacene la información de las canciones disponibles.| Sergio Argalle | Santiago Vargas |
 | RQ03 | El registro no tendrá asociado un límite de canciones.| Sergio Argalle | Santiago Vargas |
 | RQ04 | La aplicación deberá ser desarrollada en lenguaje Java.| Sergio Argalle | Santiago Vargas |
+
+[Volver][volver]
+
+[volver]: https://github.com/santinivargas/Aplicacion-Canciones/wiki
