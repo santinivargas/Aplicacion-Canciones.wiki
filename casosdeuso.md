@@ -2,3 +2,4 @@
 | Código| Nombre | Prioridad | 
 |------|--------|-------------|
 | [CU01](CU01) | Almacenar una canción| Alta |
+| [CU02](CU02) | Actualizar canción| Alta |
