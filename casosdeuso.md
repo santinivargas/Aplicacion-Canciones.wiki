@@ -7,7 +7,7 @@
 | [CU04](CU04) | Generar informe| Media |
 #### DIAGRAMA GENERAL DE CASOS DE USO
 
-![DC](file:///C:/Users/Usuario/Documents/Ingenieria%20de%20Sotware/Diagrama%20de%20Casos%20de%20Uso.PNG)
+![Diagrama de Casos de Uso](https://user-images.githubusercontent.com/80018875/136296258-c074b106-5b16-4c59-8739-31e30cdc1018.PNG)
 
 [Volver][volver]
 
