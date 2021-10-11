@@ -13,12 +13,13 @@
 ### Diseño
 Modelo Conceptual
 
+* [Modelo Conceptual][ModeloConceptual]
 * [Diagrama de clases][diagramadeclases]
 * [Plan de pruebas][Plandepruebas]
 * [Modelo persistencia][Modelopersistencia]
 * [Mapa de navegación][Mapadenavegación]
 
-
+[ModeloConceptual]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
 [diagramadeclases]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
 [Plandepruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
 [Modelopersistencia]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
