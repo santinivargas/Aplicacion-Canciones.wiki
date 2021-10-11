@@ -11,7 +11,6 @@
 [casosdeuso]: https://github.com/santinivargas/Aplicacion-canciones/wiki/casosdeuso
 
 ### Diseño
-Modelo Conceptual
 
 * [Modelo Conceptual][ModeloConceptual]
 * [Diagrama de clases][diagramadeclases]
