@@ -24,3 +24,20 @@
 [Modelopersistencia]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
 [Mapadenavegación]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
 
+### Construcción
+
+* [URL de la entrega][URLdelaentrega]
+* [Pruebas][Pruebas]
+* [URL ajustes pruebas][URLajustespruebas]
+
+[URLdelaentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
+[Pruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
+[URLajustespruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
+
+### Implementación
+
+* [URL Producción][URLProducción]
+* [Acta de entrega][Actadeentrega]
+
+[URLProducción]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
+[Actadeentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
