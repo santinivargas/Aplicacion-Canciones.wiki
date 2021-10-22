@@ -7,3 +7,9 @@ cálculos sobre los datos.
 
 * [Requisitos](Requisitos)
 * [Requerimientos](Requerimientos)
+* [Casos de uso](Casosdeuso)
+
+### DISEÑO
+
+* [Modelo Conceptual](Modeloconceptual)
+* [Diagrama de Clases](DiagramadeClases)
