@@ -18,7 +18,7 @@
 * [Modelo persistencia][Modelopersistencia]
 * [Mapa de navegación][Mapadenavegación]
 
-[ModeloConceptual]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
+[ModeloConceptual]: https://github.com/santinivargas/Aplicacion-canciones/wiki/Modeloconceptual
 [diagramadeclases]: https://github.com/santinivargas/Aplicacion-canciones/wiki/DiagramadeClases
 [Plandepruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
 [Modelopersistencia]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
