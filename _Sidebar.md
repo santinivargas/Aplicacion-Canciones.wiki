@@ -20,9 +20,9 @@
 
 [ModeloConceptual]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
 [diagramadeclases]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
-[Plandepruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
-[Modelopersistencia]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
-[Mapadenavegación]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
+[Plandepruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
+[Modelopersistencia]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
+[Mapadenavegación]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
 
 ### Construcción
 
@@ -30,14 +30,14 @@
 * [Pruebas][Pruebas]
 * [URL ajustes pruebas][URLajustespruebas]
 
-[URLdelaentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
-[Pruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
-[URLajustespruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
+[URLdelaentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
+[Pruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
+[URLajustespruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
 
 ### Implementación
 
 * [URL Producción][URLProducción]
 * [Acta de entrega][Actadeentrega]
 
-[URLProducción]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
-[Actadeentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki#aplicaci%C3%B3n-almacenamiento-de-canciones
+[URLProducción]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
+[Actadeentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
