@@ -14,9 +14,9 @@
 
 * [Modelo Conceptual][ModeloConceptual]
 * [Diagrama de clases][diagramadeclases]
-* [Plan de pruebas][Plandepruebas]
-* [Modelo persistencia][Modelopersistencia]
-* [Mapa de navegación][Mapadenavegación]
+* Plan de pruebas
+* Modelo persistencia
+* Mapa de navegación
 
 [ModeloConceptual]: https://github.com/santinivargas/Aplicacion-canciones/wiki/Modeloconceptual
 [diagramadeclases]: https://github.com/santinivargas/Aplicacion-canciones/wiki/DiagramadeClases
@@ -24,9 +24,9 @@
 
 ### Construcción
 
-* [URL de la entrega][URLdelaentrega]
-* [Pruebas][Pruebas]
-* [URL ajustes pruebas][URLajustespruebas]
+* URL de la entrega
+* Pruebas
+* URL ajustes pruebas
 
 [URLdelaentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
 [Pruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
@@ -34,8 +34,8 @@
 
 ### Implementación
 
-* [URL Producción][URLProducción]
-* [Acta de entrega][Actadeentrega]
+* URL Producción
+* Acta de entrega
 
 [URLProducción]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
 [Actadeentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
