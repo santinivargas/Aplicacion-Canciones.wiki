@@ -1,4 +1,9 @@
-### Modelo Relaciones
+### Aplicación almacenamiento de canciones
+A un usuario le gusta mucho la música, almacenarla y escucharla. Con el propósito de mejorar el 
+control sobre sus álbumes y el inventario de sus canciones, el administrador decide mandar a 
+construir una aplicación que permita almacenar la información de las canciones y realizar algunos 
+cálculos sobre los datos.
+#### FASE DE ANALISIS
 
-
-![ModeloRelaciones](https://user-images.githubusercontent.com/80018875/138389907-bc609929-52c4-400e-bc30-0c973bfe75c7.jpg)
+* [Requisitos](Requisitos)
+* [Requerimientos](Requerimientos)
