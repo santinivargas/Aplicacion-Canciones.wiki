@@ -20,7 +20,7 @@
 
 [ModeloConceptual]: https://github.com/santinivargas/Aplicacion-canciones/wiki/Modeloconceptual
 [diagramadeclases]: https://github.com/santinivargas/Aplicacion-canciones/wiki/DiagramadeClases
-[Plandepruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
+[Plandepruebas]: 
 [Modelopersistencia]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
 [Mapadenavegación]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
 
