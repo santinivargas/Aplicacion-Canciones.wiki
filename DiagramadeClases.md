@@ -1,5 +1,7 @@
 ### DIAGRAMA DE CLASES
-![ModeloRelaciones](https://user-images.githubusercontent.com/80018875/138389907-bc609929-52c4-400e-bc30-0c973bfe75c7.jpg)
+![Diagrama de clases](https://user-images.githubusercontent.com/91928762/138615496-4b9814de-5ecd-47c9-a187-cedf7631bfd6.jpeg)
+## DIAGRAMA DE CLASES COMPLETO CON TODAS SUS RELACIONES:
+
 
 [Volver][volver]
 
