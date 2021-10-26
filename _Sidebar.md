@@ -15,11 +15,12 @@
 * [Modelo Conceptual][ModeloConceptual]
 * [Diagrama de clases][diagramadeclases]
 * Plan de pruebas
-* Modelo persistencia
+* Modelo persistencia[modelopersistencia]
 * Mapa de navegación
 
 [ModeloConceptual]: https://github.com/santinivargas/Aplicacion-canciones/wiki/Modeloconceptual
 [diagramadeclases]: https://github.com/santinivargas/Aplicacion-canciones/wiki/DiagramadeClases
+[modelopersistencia]: 
 
 
 ### Construcción
