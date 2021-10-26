@@ -20,8 +20,7 @@
 
 [ModeloConceptual]: https://github.com/santinivargas/Aplicacion-canciones/wiki/Modeloconceptual
 [diagramadeclases]: https://github.com/santinivargas/Aplicacion-canciones/wiki/DiagramadeClases
-[modelopersistencia]: https://github.com/santinivargas/Aplicacion-canciones/wiki/DiagramadeClases
-
+[modelopersistencia]: https://github.com/santinivargas/Aplicacion-canciones/wiki/Modelo-Persistencia#modelo-persistencia
 
 ### Construcción
 
