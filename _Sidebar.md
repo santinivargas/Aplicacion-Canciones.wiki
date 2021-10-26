@@ -15,7 +15,7 @@
 * [Modelo Conceptual][ModeloConceptual]
 * [Diagrama de clases][diagramadeclases]
 * Plan de pruebas
-* Modelo persistencia[modelopersistencia]
+* [Modelo persistencia][modelopersistencia]
 * Mapa de navegación
 
 [ModeloConceptual]: https://github.com/santinivargas/Aplicacion-canciones/wiki/Modeloconceptual
