@@ -14,7 +14,6 @@
 
 * [Modelo Conceptual][ModeloConceptual]
 * [Diagrama de clases][diagramadeclases]
-* Plan de pruebas
 * [Modelo persistencia][modelopersistencia]
 * Mapa de navegación
 
