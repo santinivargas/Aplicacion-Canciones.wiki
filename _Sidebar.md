@@ -22,11 +22,11 @@
 
 ### Construcción
 
-* URL de la entrega
+* [URL de la entrega][URLdelaentrega]
 * Pruebas
 * URL ajustes pruebas
 
-[URLdelaentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
+[URLdelaentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/URL-DE-ENTREGA
 [Pruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
 [URLajustespruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
 
