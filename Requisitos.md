@@ -1,6 +1,6 @@
 | No | Descripción |
 |------|-----|
-| 1 | Debe permitir los ingresos los datos básicos de una canción (Nombre, duración, ID en la lista, nombre de álbum)|
+| 1 | Debe permitir los ingresos los datos básicos de una canción (ID en la lista, Nombre, Autor, duración, , nombre de álbum)|
 | 2 | Agregar, actualizar o eliminar una canción|
 | 3 | Listar canciones agregadas y disponibles.|
 | 4 | La opción de actualizar al usuario administrador los datos de una canción.|
