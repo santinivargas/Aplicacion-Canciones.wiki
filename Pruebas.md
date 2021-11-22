@@ -35,4 +35,11 @@
 |4. Validar que los datos estén digitados correctamente|![image](https://user-images.githubusercontent.com/80018875/142790920-ff4dce03-e337-4898-95fd-7b8d9c5e35e5.png)|
 |5. Persistir la información, y devolver mensaje de éxito|![image](https://user-images.githubusercontent.com/80018875/142790928-115522db-e2ce-412a-bd33-ab5b1241bc13.png)|
 
+| Nombre | Generar informe de una canción|
+|-------------------------|--------------------------------|
+| Descripción | El botón llamado 'Informes' genera una ventana emergente con los datos obtenidos al evaluar el método generar informe, Y obtendrá el nombre de la canción de mayor duración; el nombre nombre de la canción de menor duración; el promedio de tiempos de todas las canciones y el valor total del tiempo de canciones a la fecha. |
+| Datos entrada |Los datos ingresados previamente y cargados en la tabla|
+| Datos salida |El nombre de la canción de mayor duración; el nombre nombre de la canción de menor duración; el promedio de tiempos de todas las canciones y el valor total del tiempo de canciones a la fecha. |
+| 1. Selecciona botón informes|![image](https://user-images.githubusercontent.com/80018875/142791740-7751671c-1d66-4365-a4b3-6ffdac3185ba.png)|
+|2. Mostrar datos correspondientes a la selección|![image](https://user-images.githubusercontent.com/80018875/142791745-0223358f-f19a-4140-9fdf-0c134defa84a.png)|
 
