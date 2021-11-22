@@ -24,5 +24,15 @@
 |4. Validar que los datos estén digitados correctamente|![image](https://user-images.githubusercontent.com/80018875/142789854-1cdc6e2d-7084-46b8-9564-d028684ff61f.png)|
 |5. Persistir la información, y devolver mensaje de éxito|![image](https://user-images.githubusercontent.com/80018875/142789859-b33c8c76-fac5-4cf6-a4f4-49c13377ac9a.png)|
 
+| Nombre | Borrar canción|
+|-------------------------|--------------------------------|
+| Descripción | El usuario podrá borrar todos valores que se tengan de una canción (Nombre canción, nombre del autor, duración)|
+| Datos entrada |En el caso de la operación BORRAR se deben especificar todos los atributos del producto a eliminar.(ID, Nombre, Autor, duración, , nombre de álbum).
+| Datos salida |En caso de BORRAR una canción que no existe (es decir, que el ID, Nombre, Autor, duración, o nombre de álbum de la canción no se encuentra en la base de datos), se debe imprimir "ERROR".|
+| 1. Digitar los datos correspondientes|![image](https://user-images.githubusercontent.com/80018875/142790889-9fd73a5f-8e92-4980-8a0a-631699860ae1.png)|
+|2. Hacer click sobre el botón "Borrar"|![image](https://user-images.githubusercontent.com/80018875/142790900-d4d92eeb-6950-486f-8b6b-f59ef65b5fcd.png)|
+|3. Validar que los datos no estén vacíos|![image](https://user-images.githubusercontent.com/80018875/142790911-30c0cb00-3199-43ea-b241-50c298c5b811.png)|
+|4. Validar que los datos estén digitados correctamente|![image](https://user-images.githubusercontent.com/80018875/142790920-ff4dce03-e337-4898-95fd-7b8d9c5e35e5.png)|
+|5. Persistir la información, y devolver mensaje de éxito|![image](https://user-images.githubusercontent.com/80018875/142790928-115522db-e2ce-412a-bd33-ab5b1241bc13.png)|
 
 
