@@ -31,7 +31,7 @@
 ### Implementación
 
 * URL Producción
-* Acta de entrega
+* Acta de entrega[Actadeentrega]
 
 [URLProducción]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
-[Actadeentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
+[Actadeentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/ACTA-DE-ENTREGA-Y-CIERRE-DE-PROYECTO#acta-de-entrega-y-cierre-de-proyecto
