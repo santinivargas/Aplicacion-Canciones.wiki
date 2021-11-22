@@ -13,3 +13,8 @@ cálculos sobre los datos.
 
 * [Modelo Conceptual](Modeloconceptual)
 * [Diagrama de Clases](DiagramadeClases)
+
+### Construcción
+
+* [URL de la entrega][URLdelaentrega]
+* [Pruebas][Pruebas]
