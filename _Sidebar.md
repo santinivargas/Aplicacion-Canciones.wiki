@@ -23,7 +23,7 @@
 ### Construcción
 
 * [URL de la entrega][URLdelaentrega]
-* Pruebas[Pruebas]
+* [Pruebas][Pruebas]
 
 [URLdelaentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/URL-DE-ENTREGA
 [Pruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki/Pruebas
