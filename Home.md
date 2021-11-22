@@ -3,13 +3,13 @@ A un usuario le gusta mucho la música, almacenarla y escucharla. Con el propós
 control sobre sus álbumes y el inventario de sus canciones, el administrador decide mandar a 
 construir una aplicación que permita almacenar la información de las canciones y realizar algunos 
 cálculos sobre los datos.
-#### FASE DE ANALISIS
+#### Fase de análisis
 
 * [Requisitos](Requisitos)
 * [Requerimientos](Requerimientos)
 * [Casos de uso](Casosdeuso)
 
-### DISEÑO
+### Diseño
 
 * [Modelo Conceptual](Modeloconceptual)
 * [Diagrama de Clases](DiagramadeClases)
@@ -18,3 +18,7 @@ cálculos sobre los datos.
 
 * [URL de la entrega](URLdelaentrega)
 * [Pruebas](Pruebas)
+
+### Implementación
+
+* [Acta de entrega](Actadeentrega)
