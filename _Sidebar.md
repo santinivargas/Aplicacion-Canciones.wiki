@@ -25,7 +25,7 @@
 * [URL de la entrega][URLdelaentrega]
 * [Pruebas][Pruebas]
 
-[URLdelaentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/URL-DE-ENTREGA
+[URLdelaentrega]: https://github.com/santinivargas/Aplicacion-Canciones/wiki/URLdelaentrega
 [Pruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki/Pruebas
 
 ### Implementación
