@@ -16,7 +16,7 @@ cálculos sobre los datos.
 
 ### Construcción
 
-* [URL de la entrega](URLDEENTREGA)
+* [URL de la entrega](URLdelaentrega)
 * [Pruebas](Pruebas)
 
 ### Implementación
