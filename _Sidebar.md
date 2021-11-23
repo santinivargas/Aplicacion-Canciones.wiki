@@ -30,8 +30,8 @@
 
 ### Implementación
 
-* [Producción][produccion]
+* [Producción][Producc]
 * [Acta de entrega][Actadeentrega]
 
-[producción]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
+[Producc]: https://github.com/santinivargas/Aplicacion-canciones/wiki/_new
 [Actadeentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/ACTA-DE-ENTREGA-Y-CIERRE-DE-PROYECTO#acta-de-entrega-y-cierre-de-proyecto
