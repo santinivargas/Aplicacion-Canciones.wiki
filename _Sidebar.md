@@ -20,4 +20,19 @@
 [diagramadeclases]: https://github.com/santinivargas/Aplicacion-canciones/wiki/DiagramadeClases
 [modelopersistencia]: https://github.com/santinivargas/Aplicacion-canciones/wiki/Modelo-Persistencia#modelo-persistencia
 
+### Construcción
+
+* [URL de la entrega][URLdelaentrega]
+* [Pruebas][Pruebas]
+
+[URLdelaentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/URL-DE-ENTREGA
+[Pruebas]: https://github.com/santinivargas/Aplicacion-canciones/wiki/Pruebas
+
+### Implementación
+
+* [Producción][Producc]
+* [Acta de entrega][Actadeentrega]
+
+[Producc]: https://github.com/santinivargas/Aplicacion-canciones/wiki/Presentacion-de-Produccion
+[Actadeentrega]: https://github.com/santinivargas/Aplicacion-canciones/wiki/ACTA-DE-ENTREGA-Y-CIERRE-DE-PROYECTO#acta-de-entrega-y-cierre-de-proyecto
 
